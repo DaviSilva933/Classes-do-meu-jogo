@@ -1,26 +1,62 @@
-// Variáveis do herói
-let nomeHeroi = "Capitão Patria";
-let xpHeroi = 7500;
-let nivel = "";
+// Classe de cada herói de The Boys
 
-// Estrutura de decisão
-if (xpHeroi < 1000) {
-    nivel = "Ferro";
-} else if (xpHeroi >= 1001 && xpHeroi <= 2000) {
-    nivel = "Bronze";
-} else if (xpHeroi >= 2001 && xpHeroi <= 5000) {
-    nivel = "Prata";
-} else if (xpHeroi >= 6001 && xpHeroi <= 7000) {
-    nivel = "Ouro";
-} else if (xpHeroi >= 7001 && xpHeroi <= 8000) {
-    nivel = "Platina Diamante";
-} else if (xpHeroi >= 8001 && xpHeroi <= 9000) {
-    nivel = "Ascendente";
-} else if (xpHeroi >= 9001 && xpHeroi <= 10000) {
-    nivel = "Imortal";
-} else if (xpHeroi >= 10001) {
-    nivel = "Radiante";
+class Homelander {
+    constructor(idade) {
+        this.nome = "Homelander"
+        this.tipo = "Vilao" // Poder: laser dos olhos
+        this.idade = idade
+    }
+
+    atacar() {
+        console.log(`${this.nome}, o ${this.tipo}, atacou usando raios de laser`)
+    }
 }
 
-// Saída
-console.log(`O Anti-Herói de nome ${nomeHeroi} está no nível de ${nivel}`);
+class BillyButcher {
+    constructor(idade) {
+        this.nome = "Billy Butcher"
+        this.tipo = "Anti-herói" // Poder: força bruta
+        this.idade = idade
+    }
+
+    atacar() {
+        console.log(`${this.nome}, o ${this.tipo}, atacou usando força bruta`)
+    }
+}
+
+class Kimiko {
+    constructor(idade) {
+        this.nome = "Kimiko"
+        this.tipo = " Anti-heroína" // Poder: combate corpo a corpo
+        this.idade = idade
+    }
+
+    atacar() {
+        console.log(`${this.nome}, o ${this.tipo}, atacou usando combate corpo a corpo`)
+    }
+}
+
+class BlackNoir {
+    constructor(idade) {
+        this.nome = "Black Noir"
+        this.tipo = "Vilão" // Poder: furtividade e ataques silenciosos
+        this.idade = idade
+    }
+
+    atacar() {
+        console.log(`${this.nome}, o ${this.tipo}, atacou usando movimentos furtivos`)
+    }
+}
+
+// Criando os heróis
+const homelander = new Homelander(40)
+const billy = new BillyButcher(45)
+const kimiko = new Kimiko(25)
+const blackNoir = new BlackNoir(35)
+
+// Todos atacam
+homelander.atacar()
+billy.atacar()
+kimiko.atacar()
+blackNoir.atacar()
+
